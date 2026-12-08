@@ -16,13 +16,35 @@ export interface ExperienceInterface {
 
 export const experiences: ExperienceInterface[] = [
   {
+    id: "tencent-cloud",
+    position: "Senior AI Solution Architect",
+    company: "Tencent Cloud",
+    logo: "/experience/tencent-cloud-logo.png",
+    location: "Singapore",
+    startDate: new Date("2026-09-01"),
+    endDate: "Present",
+    description: [
+      "Lead end-to-end presales for enterprise clients and partners across Singapore and Malaysia, from C-suite discovery through POC, pricing and post-sale support.",
+      "Architect solutions and build hands-on demos across 4 AI product lines: ADP agentic AI platform, eKYC, palm biometrics, and AIGC for 3D and digital humans.",
+      "Presented the launch of Agent Development Platform (ADP) 4.0 at Tencent Cloud Day Singapore to 5,000+ viewers.",
+    ],
+    achievements: [
+      "Lead end-to-end presales for enterprise clients and partners across Singapore and Malaysia, from lead-stage engagement and C-suite discovery through solution architecture, POC execution, commercial pricing and post-sale technical support.",
+      "Advanced 5 enterprise opportunities from discovery to active POC within my first 2 months, turning business requirements into technical solutions and aligning client stakeholders with product and sales teams.",
+      "Architect solutions and build hands-on demos across 4 AI product lines (ADP agentic AI platform, eKYC, palm biometrics, and AIGC for 3D and digital humans) for clients in banking, digital wallets, government, telco, e-commerce, higher education and aged care.",
+      "Presented the launch of Tencent Cloud's Agent Development Platform (ADP) 4.0 at Tencent Cloud Day Singapore, reaching 5,000+ viewers on-site and via global broadcast, and led the booth at the Global Digital Ecosystem Summit in Shenzhen.",
+    ],
+    skills: ["Presales", "LLM", "RAG"],
+    companyUrl: "https://www.tencentcloud.com",
+  },
+  {
     id: "squirro",
     position: "Presales Engineer",
     company: "Squirro",
     logo: "/experience/squirro-logo.png",
     location: "Singapore",
     startDate: new Date("2025-12-01"),
-    endDate: "Present",
+    endDate: new Date("2026-09-01"),
     description: [
       "Drive technical discovery, solutioning, custom POCs, and SOW drafting for 12+ enterprise AI accounts across APAC.",
       "Build custom technical demos — agentic workflows, RAG, and MCP — for enterprise accounts.",
